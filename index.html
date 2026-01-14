@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Holidae - Affordable UK Getaways</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Local styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Simple meta -->
+  <meta name="description" content="Holidae — Affordable UK holiday packages and curated stays.">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Holidae</a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="browse.html">Our Packages</a></li>
+          <li><a href="#">Booking</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#" class="btn btn-primary">Log In / Sign Up</a>
+        <button id="mobileToggle" class="mobile-toggle" aria-label="Open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav drawer -->
+    <div id="mobileNav" class="mobile-nav" aria-hidden="true">
+      <ul>
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="browse.html">Our Packages</a></li>
+        <li><a href="#">Booking</a></li>
+        <li><a href="#" class="btn btn-primary block">Log In / Sign Up</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="hero-title">Discover the UK's Hidden Gems</h1>
+        <p class="hero-sub">Affordable holiday packages for your perfect British getaway.</p>
+
+        <!-- Search widget -->
+        <form class="search-card" role="search" aria-label="Search holiday packages">
+          <div class="field">
+            <label class="field-label">Where to?</label>
+            <div class="field-input">
+              <i class="fa-solid fa-location-dot"></i>
+              <input type="text" name="destination" placeholder="e.g. Cornwall, Lake District" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field-label">When?</label>
+            <div class="field-input">
+              <i class="fa-regular fa-calendar"></i>
+              <input type="text" name="dates" placeholder="Check-in - Check-out" />
+            </div>
+          </div>
+
+          <div class="field small">
+            <label class="field-label">Guests</label>
+            <div class="field-input">
+              <i class="fa-solid fa-user"></i>
+              <select name="guests" aria-label="Number of guests">
+                <option>2 Adults</option>
+                <option>1 Adult</option>
+                <option>Family (2+2)</option>
+                <option>Group (5+)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field submit">
+            <button type="submit" class="btn btn-primary btn-search">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              Search
+            </button>
+          </div>
+        </form>
+      </div>
+      <!-- background image -->
+      <img class="hero-image" src="assets/indexheroimage.jpg" alt="Scenic UK landscape" />
+    </section>
+
+    <!-- WHY BOOK -->
+    <section class="why">
+      <div class="container">
+        <div class="why-header text-center">
+          <h2>Why Book With Holidae?</h2>
+          <p class="muted">We make domestic travel simple and affordable.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon"> <i class="fa-solid fa-tags"></i> </div>
+            <h3>Unbeatable Prices</h3>
+            <p>We specialise in affordable packages so you can explore more of the UK for less money.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon"> <i class="fa-solid fa-check-double"></i> </div>
+            <h3>Verified UK Stays</h3>
+            <p>Every cottage, hotel, and lodge is personally checked by our team for quality and comfort.</p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-icon"> <i class="fa-solid fa-headset"></i> </div>
+            <h3>24/7 Support</h3>
+            <p>Real support agents available anytime during your domestic trip via phone or chat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRENDING PACKAGES -->
+    <section class="packages">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Trending This Week</h2>
+            <p class="muted">Popular destinations booked by travellers like you.</p>
+          </div>
+          <div>
+            <a href="browse.html" class="link-view">View All Packages <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/indexpackageimage1.jpg" alt="Cotswolds Golden Trip" />
+              <span class="badge">COUNTRYSIDE</span>
+            </div>
+            <div class="card-body">
+              <h3>Cotswolds Golden Trip</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> Bourton-on-the-Water</p>
+
+              <div class="rating">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <span class="muted small">4.9 (128 reviews)</span>
+              </div>
+
+              <div class="card-footer">
+                <div>
+                  <p class="muted tiny uppercase">Details</p>
+                  <p class="small">3 Nights / 2 Guests</p>
+                </div>
+                <div class="price">
+                  <p class="tiny muted">From</p>
+                  <p class="big">£1,399</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/indexpackageimage2.jpg" alt="St Ives Seaside Romantic Retreat" />
+              <span class="badge blue">COASTAL</span>
+            </div>
+            <div class="card-body">
+              <h3>St Ives Seaside Romantic Retreat</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> St Ives, Cornwall</p>
+
+              <div class="rating">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <span class="muted small">4.7 (84 reviews)</span>
+              </div>
+
+              <div class="card-footer">
+                <div>
+                  <p class="muted tiny uppercase">Details</p>
+                  <p class="small">4 Nights / 2 Guests</p>
+                </div>
+                <div class="price">
+                  <p class="tiny muted">From</p>
+                  <p class="big">£1,499</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card-media">
+              <img src="assets/indexpackageimage3.jpg" alt="Snowdonia Hill Adventure Retreat" />
+              <span class="badge green">HILL</span>
+            </div>
+            <div class="card-body">
+              <h3>Snowdonia Hill Adventure Retreat</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> Snowdonia, Wales</p>
+
+              <div class="rating">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <span class="muted small">5.0 (42 reviews)</span>
+              </div>
+
+              <div class="card-footer">
+                <div>
+                  <p class="muted tiny uppercase">Details</p>
+                  <p class="small">2 Nights / 2 Guests</p>
+                </div>
+                <div class="price">
+                  <p class="tiny muted">From</p>
+                  <p class="big">£1,199</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mobile CTA -->
+        <div class="mobile-cta">
+          <a href="browse.html" class="btn-outline">View All Packages</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="center">What our travellers say</h2>
+
+        <div class="testi-grid">
+          <div class="testi-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p class="italic">"Booking was so easy on my laptop. We found a hidden gem in Cotswolds for half the price we expected! The customer service was outstanding."</p>
+            <div class="testi-meta">
+              <div class="avatar"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <div class="name">Sarah Jenkins</div>
+                <div class="muted tiny">Manchester</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p class="italic">"Holidae made our family trip to the Lake District stress-free. The accommodation was exactly as described and the price was unbeatable."</p>
+            <div class="testi-meta">
+              <div class="avatar"><i class="fa-solid fa-user"></i></div>
+              <div>
+                <div class="name">Mike Thompson</div>
+                <div class="muted tiny">London</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="ft-col">
+          <a href="#" class="logo footer-logo">Holidae</a>
+          <p class="muted small">Making UK travel affordable, accessible, and unforgettable for everyone. Your next great British adventure starts here.</p>
+        </div>
+
+        <div class="ft-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+
+        <div class="ft-col">
+          <h4>Newsletter</h4>
+          <p class="muted small">Subscribe for the latest deals.</p>
+          <form class="newsletter" onsubmit="return false;">
+            <input type="email" placeholder="Email address" aria-label="Email address" />
+            <button class="btn btn-primary">Go</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="muted tiny">&copy; 2025 Holidae Holiday Booking. All rights reserved.</p>
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Holidae - Our Packages</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Shared stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-browse">
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Holidae</a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="browse.html" class="active">Our Packages</a></li>
+          <li><a href="#">Booking</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#" class="btn btn-primary">Log In / Sign Up</a>
+        <button id="mobileToggle" class="mobile-toggle" aria-label="Open menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav drawer -->
+    <div id="mobileNav" class="mobile-nav" aria-hidden="true">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="browse.html" class="active">Our Packages</a></li>
+        <li><a href="#">Booking</a></li>
+        <li><a href="#" class="btn btn-primary block">Log In / Sign Up</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- PAGE CONTENT -->
+  <div class="container page-wrap">
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+      <a href="index.html">Home</a>
+      <i class="fa-solid fa-chevron-right"></i>
+      <span>Our Packages</span>
+    </div>
+
+    <div class="content-grid">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="filter-card">
+          <div class="filter-head">
+            <h2>Filters</h2>
+            <a href="#" id="resetFilters" class="reset">Reset</a>
+          </div>
+
+          <!-- Price Range -->
+          <div class="filter-block">
+            <label class="filter-title">Price Per Person</label>
+            <input id="priceRange" type="range" min="50" max="1500" step="1" value="1000" />
+            <div class="range-values">
+              <span>£50</span><span id="currentPrice">£1,000</span><span>£1,500+</span>
+            </div>
+          </div>
+
+          <!-- Holiday Type -->
+          <div class="filter-block">
+            <label class="filter-title">Holiday Type</label>
+            <div class="checkbox-list">
+              <label><input type="checkbox" name="type" value="coastal"> Coastal & Beach</label>
+              <label><input type="checkbox" name="type" value="countryside" checked> Countryside & Nature</label>
+              <label><input type="checkbox" name="type" value="city"> City Break</label>
+              <label><input type="checkbox" name="type" value="glamping"> Glamping</label>
+            </div>
+          </div>
+
+          <!-- Duration -->
+          <div class="filter-block">
+            <label class="filter-title">Duration</label>
+            <div class="checkbox-list">
+              <label><input type="checkbox" name="duration" value="weekend"> Weekend (1-2 nights)</label>
+              <label><input type="checkbox" name="duration" value="short"> Short Break (3-5 nights)</label>
+              <label><input type="checkbox" name="duration" value="weekplus"> Week+ (7+ nights)</label>
+            </div>
+          </div>
+
+          <!-- Accessibility -->
+          <div class="filter-block">
+            <label class="filter-title">Accessibility <i class="fa-solid fa-wheelchair" aria-hidden="true"></i></label>
+            <div class="checkbox-list">
+              <label><input type="checkbox" name="access" value="stepfree"> Step-free access</label>
+              <label><input type="checkbox" name="access" value="groundfloor"> Ground floor bedroom</label>
+              <label><input type="checkbox" name="access" value="bathroom"> Accessible bathroom</label>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+      <!-- MAIN RESULTS -->
+      <main class="results">
+
+        <!-- Sorting -->
+        <div class="results-head">
+          <p class="results-count"><strong>6</strong> results found</p>
+          <div class="sort-wrap">
+            <label>Sort by:</label>
+            <div class="select-wrap">
+              <select id="sortSelect">
+                <option>Top Rated</option>
+                <option>Price: Low to High</option>
+                <option>Newest Added</option>
+              </select>
+              <i class="fa-solid fa-chevron-down select-icon"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid -->
+        <div class="cards-grid">
+
+          <!-- Card 1 -->
+          <article class="result-card">
+            <div class="card-media">
+              <img src="assets/browsepackageimage1.jpg" alt="Cotswolds Golden Trip">
+              <span class="badge badge-top">Popular</span>
+              <span class="rating-bubble"><i class="fa-solid fa-star"></i> 4.9</span>
+            </div>
+            <div class="card-body">
+              <h3>Cotswolds Golden Trip</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> Bourton-on-the-Water</p>
+              <div class="tags">
+                <span class="tag">3 Nights</span>
+                <span class="tag">Countryside</span>
+                <span class="tag success"><i class="fa-solid fa-check"></i> Step-free</span>
+              </div>
+              <div class="card-footer">
+                <div>
+                  <p class="tiny muted">Per Person</p>
+                  <p class="price">£799</p>
+                </div>
+                <a href="#" class="btn btn-primary btn-small">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="result-card">
+            <div class="card-media">
+              <img src="assets/browsepackageimage2.jpg" alt="St Ives Seaside Romantic Retreat">
+              <span class="rating-bubble"><i class="fa-solid fa-star"></i> 4.7</span>
+            </div>
+            <div class="card-body">
+              <h3>St Ives Seaside Romantic Retreat</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> St Ives, Cornwall</p>
+              <div class="tags">
+                <span class="tag">4 Nights</span>
+                <span class="tag">Coastal</span>
+              </div>
+              <div class="card-footer">
+                <div>
+                  <p class="tiny muted">Per Person</p>
+                  <p class="price">£899</p>
+                </div>
+                <a href="#" class="btn btn-primary btn-small">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Snowdonia -> links to package.html -->
+          <article class="result-card">
+            <div class="card-media">
+              <img src="assets/browsepackageimage3.jpg" alt="Snowdonia Hill Glamping Retreat">
+              <span class="badge badge-red">Best Value</span>
+              <span class="rating-bubble"><i class="fa-solid fa-star"></i> 5.0</span>
+            </div>
+            <div class="card-body">
+              <h3>Snowdonia Hill Glamping Retreat</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> Snowdonia, Wales</p>
+              <div class="tags">
+                <span class="tag">2 Nights</span>
+                <span class="tag">Hill</span>
+              </div>
+              <div class="card-footer">
+                <div>
+                  <p class="tiny muted">Per Person</p>
+                  <p class="price">£699</p>
+                </div>
+                <a href="package.html" class="btn btn-primary btn-small">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="result-card">
+            <div class="card-media">
+              <img src="assets/browsepackageimage4.jpg" alt="Lake District Family Escape">
+              <span class="rating-bubble"><i class="fa-solid fa-star"></i> 4.5</span>
+            </div>
+            <div class="card-body">
+              <h3>Lake District Family Escape</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> Windermere</p>
+              <div class="tags">
+                <span class="tag">5 Nights</span>
+                <span class="tag">Family</span>
+                <span class="tag success"><i class="fa-solid fa-check"></i> Ground floor</span>
+              </div>
+              <div class="card-footer">
+                <div>
+                  <p class="tiny muted">Per Person</p>
+                  <p class="price">£499</p>
+                </div>
+                <a href="#" class="btn btn-primary btn-small">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="result-card">
+            <div class="card-media">
+              <img src="assets/browsepackageimage5.jpg" alt="Peak District Hiker's Haven">
+              <span class="rating-bubble"><i class="fa-solid fa-star"></i> 4.8</span>
+            </div>
+            <div class="card-body">
+              <h3>Peak District Hiker's Haven</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> Castleton</p>
+              <div class="tags">
+                <span class="tag">2 Nights</span>
+                <span class="tag">Active</span>
+              </div>
+              <div class="card-footer">
+                <div>
+                  <p class="tiny muted">Per Person</p>
+                  <p class="price">£799</p>
+                </div>
+                <a href="#" class="btn btn-primary btn-small">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="result-card">
+            <div class="card-media">
+              <img src="assets/browsepackageimage6.jpg" alt="Norfolk Broads Boating">
+              <span class="rating-bubble"><i class="fa-solid fa-star"></i> 4.6</span>
+            </div>
+            <div class="card-body">
+              <h3>Norfolk Broads Boating</h3>
+              <p class="muted small"><i class="fa-solid fa-location-dot"></i> Wroxham</p>
+              <div class="tags">
+                <span class="tag">4 Nights</span>
+                <span class="tag">Relaxing</span>
+                <span class="tag success"><i class="fa-solid fa-check"></i> Accessible</span>
+              </div>
+              <div class="card-footer">
+                <div>
+                  <p class="tiny muted">Per Person</p>
+                  <p class="price">£999</p>
+                </div>
+                <a href="#" class="btn btn-primary btn-small">View Deal</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <button class="page-btn"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="ft-col">
+        <a class="footer-logo" href="index.html">Holidae</a>
+        <p class="muted small">Making UK travel affordable, accessible, and unforgettable for everyone. Your next great British adventure starts here.</p>
+      </div>
+
+      <div class="ft-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Help Centre</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Accessibility</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-col">
+        <h4>Newsletter</h4>
+        <p class="muted small">Subscribe for the latest deals.</p>
+        <form class="newsletter" onsubmit="return false;">
+          <input type="email" placeholder="Email address" aria-label="Email address" />
+          <button class="btn btn-primary">Go</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="muted tiny">&copy; 2025 Holidae Holiday Booking. All rights reserved.</p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
